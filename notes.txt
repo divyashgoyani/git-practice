@@ -6,6 +6,3 @@ Today I learned:
 - Version Control
 - Repository
 - Working Directory
-
-Today I also learned:
-- Staging Area
