@@ -1,0 +1,8 @@
+Day 1
+
+I am learning Git.
+
+Today I learned:
+- Version Control
+- Repository
+- Working Directory
