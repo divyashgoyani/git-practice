@@ -1,0 +1,3 @@
+Day 3
+
+Connected local repository with GitHub.
